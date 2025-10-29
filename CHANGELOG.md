@@ -1,0 +1,6 @@
+-5eb747a:docs:ADD FAQ section (swaritha,39 minutes ago)
+-1322652:merge: Resolve all conflicts between main and dev branches (swaritha,63 minutes ago)
+-02011a5:updating dev (Hanu Gupta,6 days ago)
+-0312c6f:updating main (Hanu Gupta,6 days ago)
+-fadfd24:Revise README for DevOps Simulator project (Hanu Gupta,6 days ago)
+-ae630eb:Initial commit (Hanu Gupta,6 days ago)
