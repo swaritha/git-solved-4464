@@ -1,0 +1,17 @@
+* ba12d0e (HEAD -> main, origin/main) docs:Add changelog
+* 5eb747a (tag: v1.1.0, tag: v1.0.0) docs:ADD FAQ section
+| * 67f6796 (feature/another-feature) Bad commit
+| | * a0b3574 (origin/feature/another-feature) docs: Update README
+| | * 5027a33 feat: Add test feature
+| |/  
+| * 94eaa6e (origin/feature/new-feature, feature/new-feature) feat:Add new feature
+|/  
+*   1322652 merge: Resolve all conflicts between main and dev branches
+|\  
+| * 02011a5 (instructor/dev) updating dev
+* | 0312c6f (instructor/main, instructor/HEAD) updating main
+* | fadfd24 Revise README for DevOps Simulator project
+|/  
+| * d3dd9b2 (instructor/conflict-simulator) updating conflict-simulator
+|/  
+* ae630eb Initial commit
